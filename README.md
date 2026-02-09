@@ -1,3 +1,5 @@
+> **[📚 中文学习指南 | STUDY_GUIDE_CN.md](STUDY_GUIDE_CN.md)** - 详细的架构解析、代码导读和学习路径规划，适合Go语言初学者学习IM系统开发！
+
 Centrifugo is an open-source scalable real-time messaging server. Centrifugo can instantly deliver messages to application online users connected over supported transports (WebSocket, HTTP-streaming, Server-Sent Events (aka EventSource), GRPC, WebTransport). Centrifugo has the concept of channel subscriptions – so it's a user-facing PUB/SUB server.
 
 Centrifugo is language-agnostic and can be used to build chat apps, live comments, multiplayer games, real-time data visualizations, collaborative tools, etc. in combination with any backend. It is well suited for modern architectures and allows decoupling the business logic from the real-time transport layer.
